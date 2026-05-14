@@ -1,0 +1,130 @@
+/* SignatureSuite Frontend - Custom Styles */
+
+/* Font Import */
+@import url('https://fonts.bunny.net/css?family=instrument-sans:400,500,600');
+
+/* Root Variables */
+:root {
+    --color-primary: #10b981;
+    --color-primary-dark: #059669;
+    --color-danger: #dc2626;
+    --color-warning: #f59e0b;
+    --color-info: #3b82f6;
+    --font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: #f8fafc;
+    color: #0f172a;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Focus Styles for Accessibility */
+input:focus,
+textarea:focus,
+select:focus,
+button:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* Flash Messages Animation */
+.success-toast {
+    animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    body {
+        background: white;
+    }
+    
+    table {
+        border-collapse: collapse;
+    }
+}
+
+/* Dark Mode Support (Optional) */
+@media (prefers-color-scheme: dark) {
+    /* Uncomment to add dark mode support */
+    /* body {
+        background-color: #0f172a;
+        color: #f8fafc;
+    } */
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) {
+    button, a {
+        padding: 0.75rem 1.5rem;
+    }
+    
+    button:active {
+        opacity: 0.8;
+    }
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: more) {
+    * {
+        border-width: 2px;
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

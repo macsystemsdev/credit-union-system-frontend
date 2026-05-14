@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SignatureSuite — Staff & Signature Cards</title>
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased" style="font-family: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;">
+    <div class="min-h-screen bg-slate-50">
+        <div class="mx-auto grid w-full max-w-6xl gap-10 px-4 py-12 lg:grid-cols-[1.2fr_0.9fr] xl:px-8">
+            <section class="hidden rounded-[2rem] bg-gradient-to-br from-emerald-700 via-slate-900 to-slate-950 p-10 text-white shadow-2xl lg:block">
+                <div class="max-w-xl space-y-6">
+                    <span class="inline-flex rounded-full bg-white/10 px-4 py-2 text-xs uppercase tracking-[0.3em] text-emerald-100">SignatureSuite</span>
+                    <h1 class="text-4xl font-semibold leading-tight">Secure access for staff and signature cards</h1>
+                    <p class="text-sm leading-6 text-emerald-100/85">Fast, trusted login built for staff and admins. Manage members, users, and member card details with confidence.</p>
+
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-3xl bg-white/10 p-4">
+                            <p class="text-xs uppercase tracking-[0.24em] text-emerald-200">Secure</p>
+                            <p class="mt-2 text-sm text-white/90">Encrypted login and password protection.</p>
+                        </div>
+                        <div class="rounded-3xl bg-white/10 p-4">
+                            <p class="text-xs uppercase tracking-[0.24em] text-emerald-200">Reliable</p>
+                            <p class="mt-2 text-sm text-white/90">Stable dashboard access for approved users.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="rounded-[2rem] bg-white p-8 shadow-2xl ring-1 ring-slate-900/5">
+                <div class="flex h-full flex-col justify-center gap-6">
+                    <div class="space-y-3 text-center">
+                        <p class="inline-flex rounded-full bg-emerald-50 px-4 py-1 text-xs font-semibold uppercase tracking-[0.3em] text-emerald-700">Secure Access</p>
+                        <h2 class="text-3xl font-semibold text-slate-900 sm:text-4xl">Sign in to SignatureSuite</h2>
+                        <p class="mx-auto max-w-md text-sm leading-6 text-slate-500">Access your member and signature card dashboard with secure sign in for staff and administrators.</p>
+                        <p class="mx-auto max-w-md text-sm leading-6 text-slate-500">This demo frontend includes dashboard, members, users, branches, and activity log pages. Use the navigation links in other pages to preview the full application flow. Go to <a href="sitemap.html" style="color: blue;">site-map</a> to navigate this website</p>
+                    </div>
+
+                    <form class="space-y-6">
+                        <div class="rounded-3xl bg-slate-50 p-6 shadow-sm ring-1 ring-slate-200">
+                            <div class="space-y-5">
+                                <div>
+                                    <label for="email" class="mb-2 block text-sm font-medium text-slate-700">Email</label>
+                                    <input id="email" type="email" name="email" placeholder="your@email.com" class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 focus:outline-none" />
+                                </div>
+
+                                <div>
+                                    <label for="password" class="mb-2 block text-sm font-medium text-slate-700">Password</label>
+                                    <input id="password" type="password" name="password" placeholder="••••••••" class="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 focus:outline-none" />
+                                </div>
+
+                                <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                                    <label for="remember_me" class="inline-flex items-center gap-2 text-sm text-slate-600">
+                                        <input id="remember_me" type="checkbox" class="h-4 w-4 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500" name="remember">
+                                        <span>Remember me</span>
+                                    </label>
+                                    <a href="#" class="text-sm font-medium text-emerald-600 hover:text-emerald-700">Forgot your password?</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid gap-4">
+                            <button type="submit" class="w-full rounded-3xl bg-emerald-600 px-6 py-3 text-base font-semibold text-white transition hover:bg-emerald-700">Log in</button>
+                            <p class="text-center text-sm text-slate-500">Need help? Contact your admin for access support.</p>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>

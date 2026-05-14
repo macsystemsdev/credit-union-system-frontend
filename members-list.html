@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SignatureSuite - Members</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 antialiased">
+    <div class="lg:flex lg:min-h-screen">
+        <aside class="hidden lg:flex lg:w-72 xl:w-80 flex-col bg-slate-950 text-white shadow-xl">
+            <div class="flex items-center gap-3 border-b border-white/10 px-6 py-6">
+                <div class="flex h-12 w-12 items-center justify-center rounded-3xl bg-emerald-500/15 text-emerald-200 font-semibold">SS</div>
+                <div>
+                    <p class="text-xs uppercase tracking-[0.3em] text-slate-400">SignatureSuite</p>
+                    <p class="mt-1 text-xl font-semibold">Member Hub</p>
+                </div>
+            </div>
+
+            <nav class="flex-1 overflow-y-auto px-4 py-6 space-y-1">
+                <a href="dashboard.html" class="block rounded-3xl px-4 py-3 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white">Dashboard</a>
+                <a href="#" class="block rounded-3xl bg-slate-800 px-4 py-3 text-sm font-medium text-white">Members</a>
+                <a href="users-list.html" class="block rounded-3xl px-4 py-3 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white">Users</a>
+                <a href="branches-list.html" class="block rounded-3xl px-4 py-3 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white">Branches</a>
+                <a href="activity-logs.html" class="block rounded-3xl px-4 py-3 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white">Activity Logs</a>
+            </nav>
+
+            <div class="border-t border-white/10 px-6 py-5">
+                <p class="text-xs uppercase tracking-[0.3em] text-slate-500">Signed in as</p>
+                <p class="mt-2 text-sm font-medium">John Administrator</p>
+                <form class="mt-4">
+                    <button type="submit" class="inline-flex w-full items-center justify-center rounded-3xl bg-slate-100 px-4 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200">Logout</button>
+                </form>
+            </div>
+        </aside>
+
+        <div class="flex-1">
+            <header class="bg-white border-b border-slate-200 shadow-sm">
+                <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 sm:px-6 lg:px-8 lg:flex-row lg:items-center lg:justify-between">
+                    <div>
+                        <p class="text-xs uppercase tracking-[0.3em] text-slate-500">SignatureSuite</p>
+                        <h1 class="mt-2 text-2xl font-semibold text-slate-900">Members</h1>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3">
+                        <div class="hidden rounded-3xl bg-slate-100 px-4 py-3 text-sm text-slate-700 sm:block">
+                            Good to see you, John Administrator
+                        </div>
+                        <form class="lg:hidden">
+                            <button type="submit" class="inline-flex items-center justify-center rounded-2xl border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-slate-400 hover:bg-slate-50">Logout</button>
+                        </form>
+                    </div>
+                </div>
+                <nav class="border-t border-slate-200 bg-white lg:hidden">
+                    <div class="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 py-3 sm:px-6">
+                        <a href="dashboard.html" class="shrink-0 rounded-2xl px-4 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-900">Dashboard</a>
+                        <a href="#" class="shrink-0 rounded-2xl bg-slate-900 px-4 py-2 text-sm font-semibold text-white">Members</a>
+                        <a href="users-list.html" class="shrink-0 rounded-2xl px-4 py-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-slate-900">Users</a>
+                    </div>
+                </nav>
+            </header>
+
+            <main class="bg-slate-50 px-4 py-6 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-7xl space-y-6">
+                    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+                        <form method="GET" class="flex w-full gap-3 lg:max-w-2xl">
+                            <label for="searchInput" class="sr-only">Search</label>
+                            <input id="searchInput" type="text" name="search" placeholder="Search account number or name..." class="min-w-0 flex-1 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-900 shadow-sm focus:border-emerald-500 focus:ring-emerald-500 focus:outline-none" />
+                            <button type="submit" class="rounded-2xl bg-emerald-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-emerald-700">Search</button>
+                        </form>
+
+                        <div class="flex flex-wrap gap-3">
+                            <a href="member-add.html" class="inline-flex items-center justify-center rounded-3xl bg-emerald-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700">Add Member</a>
+                        </div>
+                    </div>
+
+                    <div class="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left text-sm">
+                                <thead class="bg-slate-50 text-xs uppercase tracking-[0.16em] text-slate-500">
+                                    <tr>
+                                        <th class="p-4">Account</th>
+                                        <th class="p-4">Name</th>
+                                        <th class="p-4">Created By</th>
+                                        <th class="p-4"></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="border-t hover:bg-slate-50">
+                                        <td class="p-4 font-medium text-slate-900">ACC-001</td>
+                                        <td class="p-4 text-slate-700">John Smith</td>
+                                        <td class="p-4 text-slate-700">Sarah Admin</td>
+                                        <td class="p-4 text-right">
+                                            <div class="flex flex-wrap justify-end gap-4">
+                                                <a href="member-detail.html" class="text-emerald-600 hover:underline">View</a>
+                                                <a href="member-edit.html" class="text-blue-600 hover:underline">Edit Card</a>
+                                                <a href="member-delete.html" class="text-red-600 hover:underline">Delete</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-t hover:bg-slate-50">
+                                        <td class="p-4 font-medium text-slate-900">ACC-002</td>
+                                        <td class="p-4 text-slate-700">Jane Doe</td>
+                                        <td class="p-4 text-slate-700">James Staff</td>
+                                        <td class="p-4 text-right">
+                                            <div class="flex flex-wrap justify-end gap-4">
+                                                <a href="member-detail.html" class="text-emerald-600 hover:underline">View</a>
+                                                <a href="member-edit.html" class="text-blue-600 hover:underline">Edit Card</a>
+                                                <a href="member-delete.html" class="text-red-600 hover:underline">Delete</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-t hover:bg-slate-50">
+                                        <td class="p-4 font-medium text-slate-900">ACC-003</td>
+                                        <td class="p-4 text-slate-700">Robert Johnson</td>
+                                        <td class="p-4 text-slate-700">Sarah Admin</td>
+                                        <td class="p-4 text-right">
+                                            <div class="flex flex-wrap justify-end gap-4">
+                                                <a href="member-detail.html" class="text-emerald-600 hover:underline">View</a>
+                                                <a href="member-edit.html" class="text-blue-600 hover:underline">Edit Card</a>
+                                                <a href="member-delete.html" class="text-red-600 hover:underline">Delete</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr class="border-t hover:bg-slate-50">
+                                        <td class="p-4 font-medium text-slate-900">ACC-004</td>
+                                        <td class="p-4 text-slate-700">Michael Brown</td>
+                                        <td class="p-4 text-slate-700">James Staff</td>
+                                        <td class="p-4 text-right">
+                                            <div class="flex flex-wrap justify-end gap-4">
+                                                <a href="member-detail.html" class="text-emerald-600 hover:underline">View</a>
+                                                <a href="member-edit.html" class="text-blue-600 hover:underline">Edit Card</a>
+                                                <a href="member-delete.html" class="text-red-600 hover:underline">Delete</a>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center gap-2">
+                        <a href="#" class="inline-flex items-center justify-center rounded-2xl border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100">Previous</a>
+                        <a href="#" class="inline-flex items-center justify-center rounded-2xl bg-emerald-600 px-4 py-2 text-sm font-medium text-white">1</a>
+                        <a href="#" class="inline-flex items-center justify-center rounded-2xl border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100">2</a>
+                        <a href="#" class="inline-flex items-center justify-center rounded-2xl border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100">Next</a>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
